@@ -1,0 +1,28 @@
+# Project Gutenberg, Shuckburgh's Polybius, 1889
+
+- Slug: `gutenberg-shuckburgh-polybius`
+- URLs opened: https://www.gutenberg.org/ebooks/44125 , https://www.gutenberg.org/cache/epub/44125/pg44125.txt , https://www.gutenberg.org/ebooks/44126 , and https://www.gutenberg.org/cache/epub/44126/pg44126.txt on 15 December 2026. The Fall 2024 historical PDF was opened again at https://directedstudies.yale.edu/sites/default/files/files/hp%20syllabus%20fall%202024.pdf .
+- Tier: 2 for what these pages print. The plain-text files are the translation. Not in `raw/`. Not the course PDF marked on the syllabus. Not Grene's Herodotus. Not a Warner title page.
+- Status: KEEP for the title pages, the copyright cells, and the chapter openings below. The rights line is CONTESTED. The HTML date attributes are CONTESTED with the visible dates. Not the assigned PDF.
+
+Both bibliographic tables print Author Polybius, Contributor "Hultsch, Fridericus (Friedrich Otto), 1833-1906", and Translator "Shuckburgh, Evelyn S. (Evelyn Shirley), 1843-1906". Volume 1 is eBook-No. 44125, "The Histories of Polybius, Vol. 1 (of 2)". Volume 2 is eBook-No. 44126, "The Histories of Polybius, Vol. 2 (of 2)". Each Copyright cell prints "Public domain in the USA." Each visible Release Date cell prints "Nov 8, 2013". Each visible Last Update cell prints "Oct 23, 2024". The plain-text header of each file prints "Release date: November 8, 2013" and "Most recently updated: October 23, 2024". Volume 1's plain-text header names eBook #44125. Volume 2's names eBook #44126 and says the first volume is #44125.
+
+Each title page prints "TRANSLATED FROM THE TEXT OF F. HULTSCH", "EVELYN S. SHUCKBURGH, M.A.", "LATE FELLOW OF EMMANUEL COLLEGE, CAMBRIDGE", "IN TWO VOLUMES", "MACMILLAN AND CO.", "AND NEW YORK", "1889", and "All rights reserved". Volume 1 prints "VOL. I" and "LONDON". Volume 2 prints "VOL. II" and "London". Neither title page prints an ISBN. The bibliographic tables print ISBN (HTML) 979-8-238-44125-2 on volume 1 and 979-8-238-44126-9 on volume 2. Those strings are not on the title pages.
+
+Volume 1's contents print "BOOKS I TO IX" and "1-602". Volume 2's contents print "BOOKS X TO XXXIX" and "1-541". Volume 2's transcriber note prints that the index is wrong "as there is no Chapter 15 in Book XXXIV and no Chapter 59 in Book VI."
+
+The Fall 2024 PDF, page 3, prints "Polybius, Histories, I.1-6; III.1-6, 10-11, 30-32, 77-81; VI.2-18, 25-26, 36-39, 41-58; X.2; XI.19 (pdf)". Page 1 says "II.35-41 refers to Book 2, Chapters 35 through 41." The PDF does not name Shuckburgh, Hultsch, Macmillan, or 1889.
+
+Book I chapter 1 opens "Had the praise of History been passed over by former Chroniclers". Book I chapter 6 opens "It was in the nineteenth year after the sea-fight at Aegospotami, and the sixteenth before the battle at Leuctra". Book III chapter 1 opens "I stated in my first book that my work was to start from the Social war, the Hannibalian war, and the war for the possession of Coele-Syria." Book VI is headed "PREFACE". Chapter 1 opens "I am aware that some will be at a loss to account for my interrupting the course of my narrative" and prints "nearly the whole world fell under the power of Rome in somewhat less than fifty-three years". The next numbered marker in that book is chapter 3. There is no "+2.+" between them. After the row of asterisks the unnumbered paragraph opens "What is really educational and beneficial to students of history is the clear view of the causes of events". Chapter 35 is followed by chapter 37. There is no "+36.+". There is no "+23.+" and no "+59.+". Chapter 41 opens "When the army on the march is approaching the place of encampment". Chapter 58 opens "Resuming my history from the point at which I started on this digression". The other numbers in the PDF's Book I, Book III, and Book VI spans are numbered in this file, including I.1 through I.6, III.77, III.81, VI.18, and VI.58. Book X chapter 2 opens "Being about to narrate the exploits of Publius Scipio in Iberia". Book XI chapter 19 opens "What profit is it to our readers to describe wars and battles, the storming of cities and the enslavement of their inhabitants, if they are to know nothing of the causes which conduce to success and failure?"
+
+CONTESTED: each title page prints "All rights reserved" and each Copyright cell prints "Public domain in the USA." Both stay. CONTESTED: on each bibliographic table the Release Date row's attribute prints `2024-10-23` and the Last Update row's attribute prints `2013-11-08`. The visible cells and both plain-text headers print the opposite pairing, November 8, 2013 and October 23, 2024. The attributes do not replace those visible dates.
+
+Countercheck: the PDF marks this reading "(pdf)" and does not name this translator. Book VI in this file has no numbered chapter 2 and no numbered chapter 36, and the PDF asks for VI.2-18 and VI.36-39. The openings that are numbered do not identify the course PDF. This file does not print "Rex Warner, Penguin, 1971," and it does not open Grene's Book One.
+
+## DROP
+
+An Internet Archive title search for "British National Bibliography" in 1971 returned `"numFound": 0`. The same search for 1972 returned `"numFound": 0`. A title search for penguin and catalogue, stocklist, or "complete list", in 1971, returned `"numFound": 0`. Those zeros are title searches. They are not a national-bibliography page, and they do not erase the xISBN year 1971. No Warner title page was read off them.
+
+## Linked pages
+
+[[gutenberg-opened-texts]] · [[directed-studies-week-syllabi]] · [[polybius]] · [[evelyn-shuckburgh]] · [[self-taught-ivy-core]] · [[yale-distribution-and-directed-studies]]

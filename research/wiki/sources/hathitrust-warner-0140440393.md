@@ -1,0 +1,26 @@
+# HathiTrust bibliographic API, ISBN 9780140440393
+
+- Slug: `hathitrust-warner-0140440393`
+- URL opened: https://catalog.hathitrust.org/api/volumes/brief/isbn/9780140440393.json on 26 November 2026
+- Tier: 2 for what this HathiTrust brief record prints. Not in `raw/`. Not a title page. The volume was not opened.
+- Status: KEEP for the publication date, OCLC number, and LCCN this JSON prints. Not 1971. The HTML record page was not opened.
+
+The JSON key `002995429` prints `recordURL` `https://catalog.hathitrust.org/Record/002995429`, `titles` "History of the Peloponnesian War", `isbns` "9780140440393" twice, `oclcs` "777896", `lccns` "73174843", and `publishDates` "1972". The item object prints `orig` "University of California", `htid` `ucbk.ark:/28722/h2jd4q483`, `rightsCode` "ic", `lastUpdate` "20220513", and `usRightsString` "Limited (search-only)". The file does not print Warner, Finley, Penguin, a page count, or 1971. `lastUpdate` is 20220513. That string is not the publish date.
+
+https://catalog.hathitrust.org/Record/002995429 returned a "Just a moment..." page and no record body. That HTML fetch is a DROP. The brief JSON above is the opened record. The search-only volume was not opened.
+
+[[svsu-warner-finley-thucydides]] prints OCLC 777896 with an unbracketed 1972. [[loc-warner-finley-73174843]] is LCCN 73174843 and does not print a publication year. This JSON pairs that LCCN and that OCLC with `publishDates` "1972" on ISBN 9780140440393. [[ia-warner-xisbn]] prints 1971 on an object that also lists 0140440399, 777896, and both 94155444 and 73174843. This file prints 1972 and only 73174843. Both years stay. [[loc-crawley-everyman-94155444]] is the other LCCN. It is not this ISBN.
+
+The same brief endpoint returned `"records": {}` and `"items": []` for LCCN 94155444, for ISBN 9780226327723, and for LCCN 86013635. Those three responses are a DROP. They do not open Grene, and they do not replace the Everyman MARC.
+
+Later open, 27 November 2026: https://catalog.hathitrust.org/api/volumes/full/oclc/777896.json and https://catalog.hathitrust.org/api/volumes/brief/isbn/0140440399.json. Both return record `002995429`. The brief `isbns` array still prints "9780140440393" twice. The full MARC field 020 prints `0140440399`. Control field 008 prints `731026s1972`. Field 005 prints `20220502000000.0`. Field 019 prints `936417` and `7044987`. Field 245 prints "History of the Peloponnesian War." and "Translated by Rex Warner, with an introd. and notes by M. I. Finley". Field 250 prints "[Rev. ed". Field 260 prints "Harmondsworth, Eng.," "Baltimore] :", "Penguin Books,", and "[1972]". Field 300 prints "648 pages :" "maps ;" "19 cm". Field 050 prints `DF229.T5` `J6 1972`. One field 090 prints `XMAC.W283.H58` with subfield 9 `LOCAL`. One prints `DF229.T5` `J6 1972` with `LOCAL`. One prints `DF229.T5` `W3 1972`. Field 504 prints "Bibliography: p. [621]-623". Field 700 prints "Warner, Rex, 1905-1986" and "Finley, M. I. (Moses I.), 1912-1986". The item is still `orig` "University of California", `htid` `ucbk.ark:/28722/h2jd4q483`, `rightsCode` "ic", `lastUpdate` "20220513", and "Limited (search-only)". The brief JSON for OCLC 936417 and for OCLC 7044987 returns this same record and this same item. The sentence above, that the brief file does not print Warner or a page count, stays true of the brief JSON. The full MARC does print them. The volume was still not opened. It does not print 1971.
+
+[[ia-jowett-thucydides-1881]] is five opened scans whose metadata also prints OCLC 777896. Their title pages print B. Jowett and the Clarendon Press, 1881, and the DjVu counts for Warner are 0. This MARC and those title pages stay. This record does not identify the University of California volume with those scans.
+
+Later open, 28 November 2026. The brief endpoint for OCLC 809044337 and for OCLC 874862813, the eighteenth and the twenty-second numbers on the first [[ia-warner-xisbn]] object, returns this same record `002995429`, `publishDates` "1972", and the same search-only item. The brief endpoint returned `"records": {}` and `"items": []` for the other numbers opened from that object: 16643250, 256221901, 317948399, 441821743, 495468884, 504032135, 696023833, 716378196, 749311212, 777915588, 778809946, 781606272, 807209004, 809154042, 811361504, 813172957, and 879838639, and for 652010172, the OCLC on the xISBN object whose year is 2008 and whose ISBN is 014044811X. Those empty responses are a DROP. They are not a 1971 volume. The two hits that did open are this 1972 record. The volume was still not opened.
+
+Later open, 13 December 2026. The brief endpoint for OCLC 769176790, the twelfth number on the first [[ia-warner-xisbn]] object, returned `"records": {}` and `"items": []`. The 28 November list skipped that number. The empty response is a DROP. It is not a 1971 volume. The Archive item whose `oclc-id` array includes the number still prints date 1972.
+
+## Linked pages
+
+[[ia-warner-xisbn]] · [[loc-crawley-everyman-94155444]] · [[loc-warner-finley-73174843]] · [[svsu-warner-finley-thucydides]] · [[penguin-warner-thucydides]] · [[directed-studies-week-syllabi]] · [[rex-warner]] · [[ia-jowett-thucydides-1881]] · [[benjamin-jowett]] · [[ia-vari-thucydides-1971]] · [[ia-penguin-companion-1971]] · [[self-taught-ivy-core]]
