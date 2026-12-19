@@ -1,22 +1,21 @@
 # The Ivy League Curriculum, Self-Taught
 
-What an Ivy League core curriculum actually requires, and how a reader might rebuild one from the lecture videos and course materials those colleges publish.
+A static study site for the research wiki in `research/`. It presents the eight colleges, Core and Directed Studies syllabi, reading lists, syntheses, and the compiled wiki pages as a searchable reader.
 
-The app is a shell: a home page and a layout. It does not serve the research. Notes, sources, and the syllabus synthesis live in `research/`.
+The site is vanilla HTML, CSS, and JavaScript. A Node.js script with no packages parses the markdown, writes an allowlisted `_site/` directory, and checks that internal links resolve and that lab, log, and other internal files stay out of the published output.
 
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-The app is Next.js (App Router) and TypeScript. To check that it builds:
+## Build locally
 
 ```bash
-npm run build
+node scripts/build.js
 ```
+
+Serve `_site/` with any static file server. Hash routes such as `#/syllabi` and `#/page/literature-humanities` work on GitHub Pages.
+
+## Live site
+
+https://acolyer13.github.io/ivy-league-curriculum/
 
 ## Research
 
-`research/` uses the same method as the sibling research repositories. `research/AGENTS.md` is the schema. `research/program.md` is `DRAFT` / `BLOCKED`. The lab scripts stay unconfigured and are not run. The brief is `research/research-brief.md`.
+`research/` holds the wiki and method files. `research/AGENTS.md` is the schema. The brief is `research/research-brief.md`. The published site reads the wiki; it does not publish `research/lab/`, `research/raw/`, `research/program.md`, or `research/wiki/log.md`.
