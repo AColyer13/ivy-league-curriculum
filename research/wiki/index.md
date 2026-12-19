@@ -1,0 +1,273 @@
+# Index
+
+Read this before a query. Four sections, in this order. Entries inside each section are alphabetized by title.
+
+## Sources
+
+- [[bibliovault-grene-herodotus]] — BiblioVault, The History: David Grene, University of Chicago Press, 1988, cloth 978-0-226-32770-9. KEEP. The year is CONTESTED with © 1987. The call number on the same page prints 1987. Not the text.
+- [[blackwells-warner-thucydides]] — Blackwell's, History of the Peloponnesian War: ISBN 9780140440393, 28 Feb 1974, 648 pages, 474g. DROP as an authority. A bookseller table, not the publisher page.
+- [[solo-bodleian-catalog]] — Bodleian Libraries, SOLO: ISBN 0140440399 is c1972, 648 p., with Finley, and also 1954, 572 p., L39, no Finley. Grene is c1987, x, 699 p, and field 015 prints GB 88-64529. KEEP. Years CONTESTED. Not 1971. Not the text.
+- [[bl-warner-thucydides]] — British Library, History of the Peloponnesian War: Rex Warner and M. I. Finley, Harmondsworth, Penguin, 1972, 648 p., 19 cm, ISBN 0140440399. KEEP. Not 1971. Not a title page.
+- [[bl-grene-herodotus]] — British Library, The history: David Grene, Chicago and London, c1987, x, 699 p., 22 cm, LCCN 86013635. KEEP. Page count stays against 710. Not the text.
+- [[brown-degree-requirements]] — Brown University, Degree Requirements: 30 credits, a concentration, writing twice, eight semesters. KEEP.
+- [[brown-open-curriculum]] — Brown University, Explore the Open Curriculum: no general core, no GPA, more than 50 years. KEEP.
+- [[global-thucydides-catalogue]] — Ca' Foscari, Global Thucydides: Warner's Penguin translation is dated 1954, and the Finley revision is dated 1972. The place line prints Harmondswort. KEEP. Not a title page. Not 1971.
+- [[copyright-entries-1972-registrations]] — Catalog of Copyright Entries, 1972 current registrations: page 3709 registers Men of Athens under WARNER, REX, Bodley Head, 264 p., 7 September 1972, AF35356. Page 1585 does not print his name. KEEP. Not Penguin, and not 1971.
+- [[copyright-entries-1972-title-index]] — Catalog of Copyright Entries, 1972 title indexes: pages 1980 and 4073 do not print History of the Peloponnesian War. Page 4153 prints Men of Athens under WARNER, REX. KEEP. Not Penguin, and not 1971.
+- [[copyright-entries-1973]] — Catalog of Copyright Entries, 1973 books volumes: pages 2074 and 4205 do not print History of the Peloponnesian War. Page 1459 is Snyder, Peloponnesian studies, A431363, 30 April 1973. Page 1652 is Ross T. Warner, A433699, and does not print WARNER, REX. Page 3039 is Penguin, Love's labor's lost, A472129, 28 August 1973. KEEP. Not the Penguin Thucydides, and not 1971.
+- [[copyright-entries-1975]] — Catalog of Copyright Entries, 1975 books volumes: page 2401 registers Hobbes's Thucydides, Richard Bulger Schlatter, 587 p., Rutgers, 17 March 1975, A627016. Page 1385 prints Warner, Rex, see Warner, Reginald Ernest. Page 2844 is The Cult of power, renewed 16 June 1975, R608820. Pages 638 and 590 do not print History of the Peloponnesian War. KEEP. Not Penguin, and not 1971.
+- [[copyright-entries-1976]] — Catalog of Copyright Entries, 1976 books volumes: Dewald A767872, 15 July 1976; Woito A767811, 15 July 1976; Brubacher A762981, 15 June 1976; Cragg A791183, 15 September 1976. Pages 644 and 666 do not print History of the Peloponnesian War. Pages 1519 and 1566 do not print Warner, Rex. KEEP. Not Penguin, and not 1971.
+- [[copyright-entries-1977]] — Catalog of Copyright Entries, 1977 books volumes: Fornara, Archaic times to the end of the Peloponnesian War, Johns Hopkins, 8 March 1977, 231 p., A849127. David Grene, Man in his pride, © 13 October 1950, renewed 14 December 1977, R680879. Pages 661 and 753 do not print History of the Peloponnesian War. Pages 1577 and 1782 do not print Warner, Rex. KEEP. Not Penguin, and not 1971.
+- [[copyright-entries-1978-part1]] — Catalog of Copyright Entries, Fourth Series, Part 1, 1978: Koster, Northeast Peloponnese, University Microfilms, c1977, TX 10-254, registered 15 March 1978. Name-index page 774 does not print Warner, Rex. KEEP. The December 1977 boilerplate is CONTESTED with January–March 1978. Not Penguin, and not 1971.
+- [[copyright-entries-1971-crossrefs]] — Catalog of Copyright Entries, Jan-June 1971, cross-references: page 1381 prints THUCYDIDES, Athens at war, see WARNER, REX. Page 1442 registers Volk's Melian dialogue, A248074, 29 January 1971. KEEP. Not Penguin.
+- [[copyright-entries-warner-1971]] — Catalog of Copyright Entries, Jan-June 1971, page 1457: Rex Warner, Athens at War, Bodley Head, 174 p., 26 March 1970, AF32516. KEEP. The title index names History of the Peloponnesian War under him and does not print Penguin. Not 1971 as an imprint.
+- [[copyright-entries-1974-jan-june]] — Catalog of Copyright Entries, Jan-June 1974: page 2856 renews The Aerodrome, Rex Warner, © 11 December 1946, A9229, on 8 March 1974, R572964. The Thucydides lines are Stadter, Heiny, and Lord. KEEP. Not Penguin, and not 1971.
+- [[copyright-entries-1971-jul-dec]] — Catalog of Copyright Entries, July–December 1971: page 3953 does not print History of the Peloponnesian War. Page 3744 renews Return of the traveller, R514408, 1 October 1971, from © 15 October 1943. KEEP. Not Penguin.
+- [[copyright-entries-1974-cardavon]] — Catalog of Copyright Entries, July–December 1974: page 4632 registers The History of the Peloponnesian War, Richard Crawley, Cardavon Press, 28 August 1974, A561886, 2 v. Index page 3786 points Peloponnesian War at that number. KEEP. Not Warner, and not 1971.
+- [[ccnmtl-foner-trailer-2014]] — CCNMTL announcement, 28 August 2014: the course begins 17 September, 27 weeks, three titles. KEEP, and one side of the retirement contest.
+- [[ccnmtl-online-learning-announcements]] — CCNMTL Online Learning announcements: 1 December 2014, 25 February 2015, and a Creative Commons sentence. KEEP.
+- [[chs-herodotus-selections]] — Center for Hellenic Studies, Herodotus selections: Sawlivich, then Nagy, Filos, Scott, and Stone. Scroll 1 prints 26,250 days. KEEP. Not Grene.
+- [[ccls-grene-herodotus]] — Chautauqua-Cattaraugus Library System, The history: heading "David Greene," Chicago, [1987], ©1987, x, 699 pages, ISBN 0226327701. KEEP. The surname is CONTESTED with David Grene. Not the text.
+- [[ccnmtl-foner-launch-2014]] — CCNMTL press release, 17 September 2014: Foner’s series launches on edX and is free. KEEP.
+- [[classical-review-1988-index]] — The Classical Review, 1988, Vol. XXXVIII index and contents: Greene's Herodotus, 402-3, and Grene, D. (tr.) at 402. KEEP. The surname is CONTESTED. Not the text. Not 1971.
+- [[classical-review-grene-1988]] — The Classical Review, October 1988, p. 402: Grene’s Herodotus, Pp. x + 699, and the same page prints 630 pages. KEEP. The press page prints 710. The volume index spells Greene. Page 403 was not opened.
+- [[columbia-cwr-mooc-portfolio]] — Civil War and Reconstruction MOOC, Columbia portfolio: released September 2014, revised September 2015, 27 weeks, partner Eric Foner. KEEP, and one side of the title contest.
+- [[ctl-civil-war-xseries]] — Civil War and Reconstruction XSeries, CTL portfolio: relaunched January 2018, updated August 2021, free with an optional paid certificate. KEEP, and one side of the 27-sections contest.
+- [[columbia-academic-planning-guide-2025-2026]] — Columbia College Academic Planning Guide for New Students, 2025–2026: first-year sequence, test-out rules, and the guide's partial reading lists. KEEP, and one side of contested claim C2.
+- [[columbia-family-core-page]] — Columbia College and Columbia Engineering family page: five required courses, University Writing in addition, and the Engineering reduction. KEEP, and one side of contested claim C1.
+- [[columbia-bulletin-2026-2027]] — Columbia College Bulletin, 2026–2027: SCNC CC1100 at 0.00 points, SCNC CC1000 still 4.00, and the credit-hour sentence. KEEP, and one side of grading-mode claim C3.
+- [[bulletin-art-humanities-2026-2027]] — Columbia College Bulletin, 2026–2027, Art Humanities: Ioannis Mylonopoulos as chair, 3 points, and the comma in Sofonisba, Anguissola. KEEP, and one side of C5 and C6.
+- [[bulletin-contemporary-civilization-2026-2027]] — Columbia College Bulletin, 2026–2027, Contemporary Civilization: the current "among" sentence, including KarlMarx with no space. KEEP. Supersedes the 2024–2025 author sentence.
+- [[bulletin-music-humanities-2026-2027]] — Columbia College Bulletin, 2026–2027, Music Humanities: 3.00 points, Susan Boynton, and no unit under the units sentence. KEEP, and one side of C7.
+- [[columbia-college-bulletin-2024-2025]] — Columbia College Bulletin with course listings, 2024–2025: points, authors, dates, and the credit-hour rule. KEEP, and one side of contested claims C1 and C2.
+- [[columbia-core-classes-page]] — Columbia College Core Curriculum, The Classes: five courses at the heart of the Core, University Writing handled apart from that list. KEEP, and one side of contested claim C1.
+- [[columbia-art-humanities-class]] — Columbia College, Art Humanities class page: ten units, Zeynep Çelik Alexander in the chair block, readings in CourseWorks. KEEP, and one side of C5 and C6.
+- [[columbia-cc-readings]] — Columbia College, Contemporary Civilization readings: the author, text, and unit table, with no translators. KEEP.
+- [[columbia-core-as-praxis]] — Columbia College, Core as Praxis: HUMA UN2000, letter grade, twice allowed, not described as required. KEEP.
+- [[core100-art-humanities]] — Columbia College, Core Centennial Art Humanities: Amiens is central, Breugel 1559, Sofonisba forthcoming 2019. KEEP, and one side of C9.
+- [[core100-music-humanities]] — Columbia College, Core Centennial Music Humanities: 36 study bullets, from Columba aspexit through L’amour de loin. KEEP, and one side of C8.
+- [[columbia-frontiers-class]] — Columbia College, Frontiers of Science class page: Gonzalez as chair, Hughes as director, readings in CourseWorks. KEEP.
+- [[columbia-itc-cooper-syllabus]] — Columbia section site /itc/cc/cooper/: de Selincourt, Warner, and Grene on Oedipus. Directory date 25 September 2001. No year on the syllabus. KEEP. Not Grene's Herodotus.
+- [[columbia-lit-hum-texts-1937]] — Columbia College, Literature Humanities texts, 1937–present: Odyssey 1997–present, Song of Solomon 2015–present, Sappho as POEMS. KEEP, and one side of C4.
+- [[columbia-literature-humanities-readings]] — Columbia College, Literature Humanities readings: fall Odyssey and spring Song of Solomon, no translator. KEEP, and one side of C4.
+- [[columbia-lithum-adams]] — Columbia Literature Humanities section, Rachel Adams: de Selincourt and Warner, Penguin, no year. Grene is the Oedipus line. Book I ends at page 87. KEEP. Not the 2026 readings page.
+- [[columbia-music-humanities-class]] — Columbia College, Music Humanities class page: thirteen units and twenty-three people, reconfirmed 22 November 2026, no composition title. KEEP, and one side of C7.
+- [[columbia-university-writing-class]] — Columbia College, University Writing class page: cap of 16, petition deadline January 29 with no year, no named book. KEEP.
+- [[amiens-cathedral-tour]] — Columbia University, Amiens Cathedral guided tour: Murray narration, vaults some one hundred and fifty feet, vessel three times as tall as it is wide. KEEP. The file does not print 10 minutes.
+- [[columbia-acropolis-360]] — Columbia University, Acropolis 360: Parthenon rebuilt 447–432 B.C.E., 225 by 100 feet, columns 34 feet, copyright 2004. KEEP. One side of C10.
+- [[marconi-parthenon-core]] — Columbia University, Marconi on the Parthenon: © 2004, scaffolding 448–432 B.C. for 16 years, bombing 26 September 1687. KEEP. One side of C10.
+- [[thaddeus-music-hum]] — Columbia University, Thaddeus Music Humanities section: Humanities W1123, Last-Modified 25 May 2015, K. 453 and Symphony No. 5. KEEP. Not the 2026 class-page list. *Don Giovanni* is not *Figaro*.
+- [[edx-columbia-ctl]] — Columbia University Center for Teaching and Learning on edX: Civil War titles through 1865–1890, with no instructor beside them. KEEP.
+- [[ia-extramarc-warner-c1985]] — Columbia University Libraries extramarc, NNC 296304: Warner and Finley, Penguin Books, c1985, 648 p., call DF229.T5 W3 1985. KEEP. Year CONTESTED with [1972] and with September 30, 1954. Not 1971. Not a title page.
+- [[columbiax-edx]] — Columbia University on edX: courses can be audited for free. Titles include two Civil War and Reconstruction parts. No instructor or year. KEEP.
+- [[columbialearn-foner-trailer]] — ColumbiaLearn trailer for the Foner Civil War MOOC: 18 September 2014, channel ColumbiaLearn. KEEP.
+- [[cornell-grene-herodotus]] — Cornell University Library, The History: David Grene, Chicago, 1987, x, 699 p. KEEP. Shelf mark D58 .H55 1987 against LC call D58 .H4713 1987. Page count CONTESTED with 710. Not the text.
+- [[cornell-library-warner-thucydides]] — Cornell University Library, two Warner Thucydides records: [1972], 648 p., Finley, and 1967, c1954, 572 p., no Finley. KEEP. Neither prints 1971.
+- [[cornell-arts-sciences-catalog]] — Cornell University, College of Arts and Sciences catalog: 120 credits, two writing seminars, and 8 courses across 10 categories. KEEP.
+- [[crossref-grene-herodotus-1987]] — Crossref, The History: published-print 1987 for ISBN 9780226327723. KEEP. January 1988 on the press author page is CONTESTED. The role "author" is CONTESTED with "Translated by." Not the text.
+- [[cs50x-2026]] — CS50x 2026: Harvard's free eleven-week OpenCourseWare, David J. Malan. KEEP.
+- [[cs50x-2026-syllabus]] — CS50x 2026 syllabus: ten problem sets, a final project, no required books. KEEP.
+- [[dartmouth-ba-requirements]] — Dartmouth College, Requirements for the Bachelor of Arts: 35 courses, world culture, and ten distributive courses. KEEP.
+- [[denver-library-warner-1972]] — Denver Public Library, History of the Peloponnesian War: New York, Penguin Books, 1972, 648 pages, 20 cm. The note dates the Finley revision 1972. KEEP. Place and height CONTESTED with the Prospector MARC. Not 1971. Not a title page.
+- [[directed-studies-hpt-syllabus]] — Directed Studies Historical and Political Thought syllabus: Fall 2024 and Spring 2025 bookshelves. KEEP, and one side of reading-list claim C2.
+- [[directed-studies-literature-syllabus]] — Directed Studies Literature syllabus: Fall 2024 and Spring 2025 bookshelves, including the printed spelling Metamorphosis. KEEP, and one side of reading-list claim C2.
+- [[directed-studies-philosophy-syllabus]] — Directed Studies Philosophy syllabus: Fall 2024 and Spring 2025 bookshelves, including the printed spelling Meditiations. KEEP, and one side of reading-list claim C2.
+- [[directed-studies-week-syllabi]] — Directed Studies week-by-week syllabi: six Fall 2024 and Spring 2025 PDFs, with editions and weekly readings. KEEP. Supersedes the unopened-file drop.
+- [[dli-warner-thucydides-scan]] — Digital Library of India scan of Warner's Thucydides: title page names him translator and introducer, no Finley. Verso prints "First published 1916." KEEP. That year is CONTESTED with 1954. Not 1971.
+- [[edx-cwr-course-pages]] — edX course pages for the Civil War and Reconstruction series: Foner on all three, partially free, certificate 50 USD. KEEP, and one side of the week-count contest.
+- [[edx-eric-foner]] — Eric Foner on edX: DeWitt Clinton Professor of History, and the 1850–1861 course title under his name. The Fiery Trial year is CONTESTED. KEEP for the appointment and the title.
+- [[graham-herodotus-histories]] — Graham School, University of Chicago: course BASC70330, closed, Landmark Herodotus, Strassler, 2 June 2009. KEEP. Not Grene. Not free.
+- [[google-books-warner-thucydides]] — Google Books metadata for a revised Warner Thucydides: prints 1972 and 656 pages, and "No eBook available." DROP as an authority. Not the publisher and not a library catalog.
+- [[google-books-warner-1974-preview]] — Google Books preview id 1byKQSdfYMwC: `pg=PT2` names Rex Warner and M. I. Finley and prints no year. The copyright view prints revised 1972. `pg=PT7` prints Connecticut 1964–1974. KEEP. Not 1971. The About block is a DROP as an authority.
+- [[google-books-grene-herodotus]] — Google Books preview, id ZIgPYmYalLMC: title page "Translated by David Grene," copyright © 1987, introduction through page 31, index page 698. KEEP. Book One was not opened. 710 against x + 699 stays.
+- [[harvard-gen-ed-home]] — Harvard College Program in General Education: one course in each of the four categories, with the office's own definitions. KEEP.
+- [[harvard-gen-ed-faq]] — Harvard College Program in General Education, Frequently Asked Questions: four GENED courses, grading by class year, and a recommended pace. KEEP.
+- [[harvard-handbook-2025-2026]] — Harvard College Student Handbook, 2025–2026: same Gen Ed count; two distribution sentences superseded by the next handbook. SUPERSEDED in those sentences.
+- [[harvard-handbook-2026-2027]] — Harvard College Student Handbook, 2026–2027: four Gen Ed courses, three distribution courses, one QRD course, Expository Writing, language, and 128 credits. KEEP.
+- [[hollis-warner-thucydides]] — Harvard Library HOLLIS, History of the Peloponnesian War: [1972] at 648 p., 1986 c1954 with [6] plates, and [1954] at 553 pages. KEEP. Lamont call W3 1975 is CONTESTED with [1972]. A 1971 query returned numFound 0. Not a title page.
+- [[hollis-grene-herodotus]] — Harvard Library HOLLIS, The history: David Grene, Chicago, 1987, x, 699 p., LCCN 86013635. KEEP. Page count CONTESTED with 710. Not the text.
+- [[harvard-western-architecture]] — Harvard University, Introduction to Western Architecture: Connors, $3,400+, archived, names Wright and Le Corbusier, not the Parthenon. KEEP. Not free.
+- [[harvardx-first-nights]] — HarvardX, First Nights: Kelly, MUS24.1x–MUS24.5x, audit free, certificate 149 USD. L’Orfeo, Messiah, the 9th, Symphonie Fantastique, and The Rite of Spring. KEEP. Handel's spelling is CONTESTED. The 9th is not Symphony no. 5.
+- [[harvardx-masterpieces-world-literature]] — HarvardX, Masterpieces of World Literature: HUM12x, partially free, certificate 299 USD, enrollment 181709. Section 2 is Gilgamesh, with no translator. KEEP. The PLL page is archived at $1,980.
+- [[harvardx-ancient-greek-hero]] — HarvardX, The Ancient Greek Hero: Nagy, Hours 9–11 assign the Odyssey, Butler adjusted, texts free on the 2013 site. KEEP. Not Fagles.
+- [[harvardx-architectural-imagination]] — HarvardX, The Architectural Imagination: GSD1x, audit free, certificate 249 USD, module 7 names Le Corbusier. KEEP. Not the Parthenon.
+- [[hathitrust-warner-0140440393]] — HathiTrust bibliographic API, ISBN 9780140440393: record 002995429, publish date 1972, OCLC 777896, LCCN 73174843. KEEP. The full MARC prints Warner, [1972], and 648 pages. OCLC 809044337 and OCLC 874862813 return the same record. Not 1971. The volume is search-only.
+- [[imslp-mozart-k453]] — IMSLP, Piano Concerto No. 17, K. 453: G major, 1784, and an opened score headed K. V. 453. KEEP. Not Figaro. The Breitkopf PDF did not open.
+- [[ia-warner-xisbn]] — Internet Archive xISBN file: year 1971 on ISBN 0140440399, Rex Warner, Penguin Books. KEEP. CONTESTED with [1972] on the same item. The first OCLC is 12402222. A Columbia extramarc on the item prints c1985. LCCN 94155444 on that object is Crawley's Everyman, 1993. Not a title page.
+- [[ia-godley-herodotus]] — Internet Archive, A. D. Godley's Loeb Herodotus: Books I–II first printed 1920, Books VIII–IX first printed 1925, MCMLXIX. Book I.32 prints 26,250 days. The index prints Leutychides and his death in 469 B.C. KEEP. The set date is CONTESTED with 1921–24. Not Grene. Not 1971.
+- [[ia-church-brodribb-annals]] — Internet Archive, Annals of Tacitus: Church and Brodribb, Macmillan, London, 1884, 436p. Printed page 1 opens "ROME at the beginning was ruled by kings." Printed page 31 is still Book I. KEEP. Not Grant, Penguin, 1996.
+- [[ia-owen-thucydides-1858]] — Internet Archive, Google scan historypeloponn01thucgoog: John J. Owen, Leavitt & Allen, New York, M.DCCC.LVIII. KEEP. The item MARC says Warner, Penguin, [1972], OCLC 777896. That binding is CONTESTED with the title page. Not 1971.
+- [[internet-archive-warner-thucydides]] — Internet Archive, History of the Peloponnesian War: metadata date 1972, 648 p., access restricted. KEEP. The text was not opened. Not 1971.
+- [[ia-jowett-thucydides-1881]] — Internet Archive, Jowett's Thucydides: five Google scans, Clarendon Press, 1881, B. Jowett. KEEP. The MARC says Warner, Penguin, [1972], OCLC 777896. That binding is CONTESTED with the title pages. Not 1971.
+- [[ia-penguin-companion-1971]] — Internet Archive, The Penguin companion to classical, Oriental and African literature: McGraw-Hill, New York, [1971, c1969], 359 p., 24 cm., ISBN 0070492816, call PA31 .P4 1971. KEEP. The extramarc prints c1969 and does not print 1971. Not Warner. Not a title page.
+- [[ia-prometheus-jowett-1998]] — Internet Archive, Prometheus Books, 1998: Benjamin Jowett, ISBN 1573922161, call DF229.T5 J6 1998, collation p. cm. KEEP. Not Warner. Not 1971. The volume was not opened.
+- [[internet-archive-macaulay-herodotus]] — Internet Archive, The history of Herodotus, volume 1: George Campbell Macaulay, 1852–1915, London Macmillan, 1890, 404 pages. KEEP. Page images not opened.
+- [[ia-grene-herodotus-marc]] — Internet Archive, The history: David Grene, Chicago, 1987, x, 699 pages, Includes index. KEEP. Page count CONTESTED with 710. The text was not opened.
+- [[ia-vari-thucydides-1971]] — Internet Archive, Thucydides History Of The Peloponnesian War: date 1971, creator Various, 582 images. The thumbnail prints Penguin Classics and does not print Warner or a year. KEEP. Not a title page. Not 1971 as an imprint.
+- [[ia-rexw-covers-1972]] — Internet Archive, two restricted Warner scans dated 1972: 662 and 666 images. A Penguin Classics cover and a blue cloth cover. KEEP. The covers do not print Warner or a year. That mismatch is CONTESTED. Not 1971.
+- [[internet-classics-archive]] — Internet Classics Archive: Rawlinson's Herodotus and Crawley's Thucydides. Educational download. Web presentation © 1994–2009. KEEP. Not public domain on the permissions page. Not Grene. Not Warner.
+- [[jhs-gomme-warner-1955]] — Journal of Hellenic Studies, November 1955: Gomme on Warner's Peloponnesian War, 553 pages, 4 maps, London, 1954, 5s. KEEP. The review body was not opened. Page count CONTESTED. A Leeds item agrees on 553 and 1954 and prints Harmondsworth. A Michigan record prints [4] pages of plates and Baltimore.
+- [[kuwait-warner-thucydides-1968]] — Kuwait University Central Library: Warner, Penguin, 1968, c1954, 6-572 p., series L39. KEEP. Year and pagination CONTESTED with Cornell's 1967, 572 p. Not Finley. Not 1971.
+- [[leeds-read-warner-thucydides]] — Leeds University Library, Herbert Read Collection: Warner, Penguin, 1954, 553 pages, spine title The Peloponnesian war. KEEP. Place CONTESTED with London. Not Finley. Not 1971.
+- [[leeds-thompson-warner-1954]] — Leeds University Library, Thompson Collection: Warner, Penguin, Harmondsworth, 1954, 553, [5] p, two pages of advertisements. KEEP. Not Finley. Not 1971.
+- [[loc-athens-at-war-78133121]] — Library of Congress, Athens at war: Dutton [1971, c1970], x, 176 p., 22 cm. Bodley Head 1970 is 174 p. and 23 cm. Heinemann Educational 1973 is 192 p. and 19 cm. KEEP. The Chicago citation drops c1970. Not Penguin.
+- [[loc-grene-bio-86013635]] — Library of Congress, contributor biography, LCCN 86013635: David Grene (1913–2002), Committee on Social Thought. KEEP. Not the text.
+- [[loc-grene-herodotus-86013635]] — Library of Congress, LCCN 86013635: catdir lists Book One through Book Nine and prints no year. The item JSON prints Chicago, 1987, and x, 699 p. KEEP. Page count CONTESTED with 710. The HTML shell displayed no record. Not the text.
+- [[loc-budney-55010440]] — Library of Congress, LCCN 55010440: Blossom Budney, Huff, puff, Hickory Hill, New York, c1955. KEEP. The HOLLIS 1954 Warner record cites this number. Not Thucydides.
+- [[loc-warner-finley-73174843]] — Library of Congress, LCCN 73174843: Warner 1905–1986, Finley died in 1986, and a publisher contents list from Book I through Book VIII. KEEP. The item JSON prints [1972] and 648 p. The related 1971 item is now opened as Dutton [1971, c1970]. Not the Penguin 1971 line.
+- [[loc-crawley-everyman-94155444]] — Library of Congress, LCCN 94155444: Richard Crawley, J.M. Dent and Everyman, 1993, ISBN 0460871536, xxi, 490 p. KEEP. The editor name is CONTESTED. Not Warner. Not 1971.
+- [[loc-cartwright-thucydides-1997]] — Library of Congress, LCCN 96045789: David Cartwright, a companion to Rex Warner's Penguin translation, University of Michigan Press, c1997, xii, 320 p. KEEP. The JSON does not print 1971.
+- [[marc-015-national-bibliography-number]] — Library of Congress, MARC 21 field 015: examples include B67-25185. KEEP. The page does not define the digits as a year.
+- [[loc-penguin-companion-78158064]] — Library of Congress, The Penguin companion, LCCN 78158064: McGraw-Hill [1971, c1969], 359 p., 24 cm., call PA31 .P4 1971. KEEP. The Chicago citation drops c1969 and prints 1971 twice. Not Warner. Digitized false.
+- [[libris-xsearch-thucydides]] — Libris xsearch: ISBN 0140440399, Harmondsworth, Penguin, 1972, and Grene's ISBN, Chicago, 1987. KEEP. An ISBN-plus-1971 query returned records 0. Not a title page.
+- [[mel-grene-herodotus]] — Michigan eLibrary, The History: David Grene, Chicago, 1987, x, 699 pages. KEEP. Three holding lines print 1988 in the call number. Page count CONTESTED with 710. Not the text.
+- [[mel-warner-1954-plates]] — Michigan eLibrary, Warner, Baltimore, 1954: 553 pages and [4] pages of plates, 18 cm. KEEP. Place CONTESTED with London, Harmondsworth, and Middlesex. Not Finley. Not 1971.
+- [[mel-warner-finley-thucydides]] — Michigan eLibrary: Warner and Finley, [1972] and ©1972, 648 pages, translation first published 1954. KEEP. Not 1971. The contents spellings are not the Library of Congress list.
+- [[mit-ocw-21h301]] — MIT OpenCourseWare, 21H.301: Warner, Penguin, 1954, against Landmark Strassler. Herodotus is de Selincourt, not Grene. KEEP, editions CONTESTED. The ISBN is on the Penguin page at 656 pages and on a MARC display at 648 pages.
+- [[reich-2014-mooc-intent]] — MOOC Completion and Retention in the Context of Student Intent: Reich, 8 December 2014, nine HarvardX courses, 2 to 10 percent of registrants, 22 percent of intenders. KEEP.
+- [[nli-grene-herodotus]] — National Library of Ireland, The History: David Grene, Chicago, 1987, x, 699 p., 22 cm. KEEP. Page count CONTESTED with 710. Not the text.
+- [[oclc-256221901]] — OCLC 256221901, third number on the 1971 xISBN cluster: Harvard and the Bodleian find 777896 as 1972 and return no record for this number. All 23 numbers sit on the Archive item dated 1972. KEEP. The cluster year stays CONTESTED. Not a title page.
+- [[openlibrary-grene-1987]] — Open Library edition OL2720233M, The history: David Grene, Chicago, 1987, pagination x, 699 p. KEEP. The cloth ISBN endpoint resolves here. Page count CONTESTED with 704 and with 710. Not the text.
+- [[openlibrary-grene-ol10192051m]] — Open Library edition OL10192051M: hardcover, March 1987, 704 pages, 8 x 5.8 x 2.2 inches, cloth ISBN 9780226327709. KEEP. Page count CONTESTED with 699, x + 699, 710, and 630. Not the text.
+- [[openlibrary-warner-0140440399]] — Open Library edition OL35652314M, ISBN 0140440399: copyright date 1954, 648 pages, call DF229.T5 J6 1972. KEEP. Those two years are CONTESTED on this record. A second file prints c1961. Not 1971.
+- [[openlibrary-warner-ol46858776m]] — Open Library edition OL46858776M: Penguin Classics, 1954-01-01, 562 pages. The title names Finley. The cover prints Rex Warner and does not print Finley or a year. KEEP. Not 1971.
+- [[openlibrary-athens-at-war]] — Open Library edition OL4767884M, Athens at War: Rex Warner, Dutton, 1971, x, 176 p. KEEP. A retelling. The LOC item adds c1970 and 22 cm. Not Penguin. Not ISBN 0140440399.
+- [[openlibrary-warner-ol7355051m]] — Open Library edition OL7355051M: Penguin Classics, September 30, 1954, 656 pages, Warner and Finley. KEEP. Page count and year CONTESTED with the Columbia c1985 record. Not 1971.
+- [[openlibrary-warner-finley-marc]] — Open Library MARC display, LCCN 73174843: [Rev. ed.], Penguin, [1972], 648 p., ISBN 0140440399, Finley introduction. KEEP for what the page prints. Not a title page. Not 1971.
+- [[open-yale-courses]] — Open Yale Courses: free, no registration, no Yale credit. KEEP.
+- [[oyc-clcv-205]] — Open Yale Courses, CLCV 205: Donald Kagan, Fall 2007. Lecture 12 assigns Herodotus, Books V–IX, with no translator. Lecture 4 discusses the Odyssey and does not assign it. KEEP.
+- [[open-yale-courses-list]] — Open Yale Courses, course list: forty rows with professor and term; two courses removed. KEEP.
+- [[oyc-further-course-pages]] — Open Yale Courses, five further pages: Iliad with no translator, O'Donnell's Confessions, The Bluest Eye, Common Sense, and numbered Federalist papers. KEEP.
+- [[oyc-hist-202]] — Open Yale Courses, HIST 202: John Merriman, Fall 2008. Lecture 5 assigns Montesquieu, Persian Letters, with no translator. KEEP.
+- [[oyc-hist-251]] — Open Yale Courses, HIST 251: Keith E. Wrightson, Fall 2009. Assignment blocks name secondary histories, not Hobbes or Locke. KEEP.
+- [[oyc-musi-112]] — Open Yale Courses, MUSI 112: Craig Wright, Listening to Music, twenty-three lecture pages. Figaro is the 1786 aria "Voi che sapete" and an overture. The course hub returned 403. KEEP. Not on the courses table.
+- [[oyc-phil-176]] — Open Yale Courses, PHIL 176: Shelly Kagan, Spring 2007. Lectures 6–9 assign Plato, Phaedo, Hackett, 1977, with no translator. KEEP.
+- [[oyc-plsc-270]] — Open Yale Courses, PLSC 270: Douglas W. Rae, Fall 2009. Lecture 3 assigns three Wealth of Nations chapters. Lecture 4 assigns the Manifesto, Part I. KEEP.
+- [[open-yale-course-pages]] — Open Yale Courses, selected course pages: Milton, Dante, political philosophy, Don Quixote, both Testaments, social theory, and Roman Architecture. KEEP.
+- [[penguin-uk-warner-ebook]] — Penguin Books (UK), ebook ISBN 9780141909394: 28/02/1974, 656 pages, £3.99. KEEP. Not 1971. The paperback page prints £14.99 and Penguin Classics.
+- [[penguin-uk-warner-thucydides]] — Penguin Books (UK), History of the Peloponnesian War: Rex Warner, M. Finley, published 28 February 1974, 656 pages, £14.99. KEEP. Not 1971. The US page prints 30 September 1954.
+- [[penguin-classics-annotated-listing]] — Penguin Group (USA), annotated Classics listing: Warner and Finley, 656 pp., ISBN 978-0-14-044039-3, $15.00, no year. Herodotus is de Sélincourt and Marincola, 672 pp. KEEP. The only 1971 is Neruda's Nobel year. Not Grene.
+- [[penguin-warner-thucydides]] — Penguin Random House, The History of the Peloponnesian War: Revised Edition, Rex Warner, M. I. Finley, published 30 September 1954, 656 pages, $21.00. KEEP. The body does not print 1971. Page count and year CONTESTED.
+- [[penn-general-education]] — Penn College, General Education Curriculum: Foundational Approaches and Sectors of Knowledge. KEEP.
+- [[penn-double-counting]] — Penn College, Policies Governing Double Counting Courses: foundational requirements use separate courses; one course cannot fill two sectors. KEEP.
+- [[penn-foundational-approaches]] — Penn College, Policies Governing Foundational Approaches: six requirements, language up to 4 course units. KEEP.
+- [[penn-sector-policies]] — Penn College, Policies Governing the Sector Requirement: seven letter-graded courses, and the Class of 2025 rule for sector VII. KEEP, and one wording of contested title C1.
+- [[penn-sectors]] — Penn College, Sectors of Knowledge: the seven sector headings, including the former name of the last. KEEP, and one wording of contested title C1.
+- [[philippine-elib-warner-thucydides]] — Philippine eLib: Warner's Thucydides, Middlesex, c1954, 553 p., 18 1/2 cm. KEEP. Place and height CONTESTED. Digital copy not available. Not 1971.
+- [[princeton-online]] — Princeton Online: free, not for credit, begun in 2012. KEEP.
+- [[princeton-online-courses]] — Princeton Online, courses: titles on the page, three of them labeled Coursera, no instructors. KEEP.
+- [[princeton-library-warner-1972]] — Princeton University Library, History of the Peloponnesian War: Rex Warner and M. I. Finley, Penguin, [1972], 648 p., OCLC 777896. KEEP. Not 1971. Edition brackets CONTESTED with HOLLIS.
+- [[princeton-general-education]] — Princeton University, General Education Requirements: A.B. and B.S.E. counts, no required course inside a distribution area. KEEP.
+- [[princeton-undergraduate-announcement]] — Princeton University, Undergraduate Announcement: 2026–27, as known on September 14, 2026. KEEP.
+- [[prospector-warner-thucydides]] — Prospector MARC, ISBN 0140440399: control 936417, Harmondsworth and Baltimore, Penguin, [1972], 648 p., 19 cm, $2.85. KEEP. Shelf calls print 1988 and 1980. Not 1971. Not a title page.
+- [[columbia-magazine-professors-last-stand]] — Professor’s Last Stand, Columbia Magazine, Fall 2014: ten weeks from 17 September, and the article’s own enrollment and completion sentences. KEEP, and one side of the retirement contest.
+- [[gutenberg-opened-texts]] — Project Gutenberg ebooks opened for the core lists, each marked public domain in the USA. eBook 7142 is Crawley's Thucydides. eBooks 2707 and 2456 are Macaulay's Herodotus, Books I–IX. KEEP. Not Warner, and not Grene.
+- [[gutenberg-clough-plutarch]] — Project Gutenberg, Plutarch: Lives of the noble Grecians and Romans: Arthur Hugh Clough, editor, eBook 674, public domain in the USA. Caesar and Marcus Brutus are in the file. KEEP. The file names no translator. Age and one verse are CONTESTED. Not the Fall 2024 pdf.
+- [[gutenberg-stewart-long-plutarch]] — Project Gutenberg, Plutarch's Lives, volumes 3 and 4: George Long and Aubrey Stewart, George Bell, 1892, eBooks 14140 and 44315, public domain in the USA. KEEP. Long's Caesar is "full fifty-six years old." Not the Fall 2024 pdf.
+- [[gutenberg-freese-livy]] — Project Gutenberg, Roman History, Books I–III: Freese, Church, and Brodribb on the 1904 title lines, revised by Duffield Osborne, eBook 10828, public domain in the USA. KEEP. Translator line CONTESTED. Not T. J. Luce, Oxford, 1998.
+- [[gutenberg-ross-tacitus]] — Project Gutenberg, Tacitus and Bracciolini: John Wilson Ross, London, 1878, eBook 9098, public domain in the USA. KEEP. Prints at least 500 gold sequins. Not a translation. Not Grant, Penguin, 1996.
+- [[gutenberg-dods-city-of-god]] — Project Gutenberg, The City of God: Marcus Dods, T. & T. Clark, Edinburgh, MDCCCLXXI, eBooks 45304 and 45305, public domain in the USA. KEEP. The Dods byline is CONTESTED with Wilson and Smith. Not Bettenson, Penguin, 2004.
+- [[gutenberg-shuckburgh-polybius]] — Project Gutenberg, The Histories of Polybius: Evelyn S. Shuckburgh, Macmillan, 1889, eBooks 44125 and 44126, public domain in the USA. KEEP. Rights line CONTESTED. Not the Fall 2024 course PDF. Book VI has no numbered chapter 2 or 36.
+- [[gutenberg-gordon-tacitus]] — Project Gutenberg, The Reign of Tiberius: Thomas Gordon, Arthur Galton, eBook 7959, public domain in the USA, signed 15 September 1890. Chapters are not numbered. KEEP. Not Grant, Penguin, 1996.
+- [[reich-mooc-pivot-postprint]] — Reich and Ruipérez-Valiente, The MOOC Pivot, postprint of Science 363 (2019): 130–131. KEEP for the postprint and Table S3.
+- [[svsu-warner-finley-thucydides]] — Saginaw Valley State University, Zahnow Library: Warner and Finley, Penguin, 1972 unbracketed, 648 pages, 19 cm. KEEP. Finley is "writer of introduction." Not 1971.
+- [[science-mooc-pivot]] — Science.org, The MOOC pivot: abstract says completion has not improved over 6 years. The HTML does not print Table S3. KEEP.
+- [[uchicago-press-grene-author]] — University of Chicago Press, David Grene: (1913–2002). The History is listed January 1988. KEEP. That month is CONTESTED with © 1987. Not the text.
+- [[uchicago-press-grene-herodotus]] — University of Chicago Press, The History: David Grene, © 1987, 710 pages, 8 maps, ISBN 9780226327723. KEEP. Page count CONTESTED. The page prints the Gordon J. Laing Award with no year. BiblioVault prints 1988 for the same paper ISBN. Not a free text.
+- [[uchicago-press-hobbes-grene-1989]] — University of Chicago Press, The Peloponnesian War: the complete Hobbes translation, David Grene, © 1989, 668 pages, 2 maps. KEEP. Not Warner. Not 1971.
+- [[umich-grene-hobbes-thucydides]] — University of Michigan Press, The Peloponnesian War, Volume One: the Thomas Hobbes translation, edited by David Grene, copyright 1959, card 59-6028. KEEP. Not the Chicago Herodotus.
+- [[unc-athens-at-war]] — University of North Carolina, Athens at war: Dutton, [1971] and [©1970], ISBN 0525260358, x, 176 pages, 22 cm. KEEP. Not Penguin.
+- [[penn-coursera]] — University of Pennsylvania on Coursera: course titles and an unlinked instructor list. The page does not say the courses are free. KEEP.
+- [[wikisource-roberts-livy]] — Wikisource, From the Founding of the City: Canon Roberts, 1905, public domain in the United States, books 1–10 and 21–45. KEEP. Not T. J. Luce, 1998. Book 1 and Book 5 were opened.
+- [[wikisource-crawley-thucydides]] — Wikisource, History of the Peloponnesian War: Richard Crawley, source unknown, translation labeled public domain before 1 January 1931. KEEP. Not Warner, 1971.
+- [[wikisource-macaulay-herodotus]] — Wikisource, The History of Herodotus: G. C. Macaulay, 1890, public domain before 1 January 1931. Book I prints 26,250 days. KEEP. Not Grene.
+- [[yale-programs-of-study-2026-2027]] — Yale College Programs of Study 2026–2027: the dean's message dating the catalog. KEEP.
+- [[yale-directed-studies-catalog]] — Yale College Programs of Study, Directed Studies: three year-long courses, distribution credit, and an author list that disagrees with the bookshelves. KEEP, contested claims C1 and C2.
+- [[yale-distributional-requirements-page]] — Yale College Programs of Study, Distributional Requirements: two course credits in each area and the writing and quantitative skills. KEEP.
+- [[yale-quicksearch-grene-1988]] — Yale Library Quicksearch: the Directed Studies Grene is Chicago, 1988, call D58 .H4713 1988. KEEP. Other Yale holdings print 1987. The year is CONTESTED. Not the text.
+- [[yale-quicksearch-warner-1972]] — Yale Library Quicksearch: the Directed Studies Warner is Penguin, [1972], call DF229.T5 J6 1972. KEEP. Not 1971.
+- [[yale-online-classical-music]] — Yale Online, Introduction to Classical Music: Craig Wright, 3 April 2017, Coursera, fee $49. KEEP. Not a free Open Yale page.
+
+## Concepts
+
+- [[art-humanities]] — Art Humanities. HUMA UN1121, 3 points, since 1947. Ten class-page units. Chair and three name strings CONTESTED. A 2004 Columbia page names the Parthenon. C9. The 447 and 448 dates are C10. KEEP.
+- [[brown-open-curriculum-concept]] — Brown Open Curriculum. No general core. Four degree obligations remain. KEEP.
+- [[columbia-academic-point]] — Columbia academic point. 14 in-class hours and about 28 out-of-class hours. SCNC CC1100 is 0.00 points. KEEP.
+- [[columbia-core-curriculum]] — Columbia Core Curriculum. The shared curriculum and the contested five-versus-six count. KEEP, count CONTESTED.
+- [[contemporary-civilization]] — Contemporary Civilization. COCI CC1101–CC1102, 4.00 points a term. The 2026–2027 author sentence and the title table supersede the 2024–2025 author sentence. KEEP, timing CONTESTED.
+- [[core-as-praxis]] — Core as Praxis. HUMA UN2000, letter grade, may be taken twice. Not described as a required Core course. KEEP.
+- [[cornell-arts-sciences-distribution]] — Cornell Arts and Sciences distribution. 120 credits and 8 courses across 10 categories. KEEP.
+- [[dartmouth-general-education]] — Dartmouth general education. 35 courses, world culture, ten distributive courses, wellness by class. KEEP.
+- [[directed-studies]] — Directed Studies. Yale's optional three-course first-year program. KEEP, reading list and one major sentence CONTESTED. British Library dates ISBN 0140440399 as 1972, 648 p. A Penguin list prints 656 pp. and no year. Ross, London, 1878, is not Grant. Freese, 1904, Books I–III, is not Luce. Grene's Book One was not opened.
+- [[expository-writing-harvard]] — Expository Writing at Harvard College. Expository Writing 20, ordinarily at D– or better in the first year. KEEP.
+- [[free-published-lectures]] — Free published lectures. Open Yale pages, including MUSI 112's twenty-three lectures, Nagy's HarvardX Odyssey hours, HUM12x Gilgamesh, GSD1x audit-free, CS50x 2026, and Foner’s edX courses. Wright's Coursera listing is $49. The Classics Archive, the CHS page, Macaulay’s 1890 Herodotus, Godley's Loeb Book I, and Jowett's 1881 Thucydides are free texts, not lectures. Ross, 1878, and Freese, Books I–III, 1904, are free texts, not lectures, and not Grant or Luce. The Graham School course is closed and names Strassler. KEEP. That series is not the Core.
+- [[frontiers-of-science]] — Frontiers of Science. SCNC CC1000, 4.00 points. SCNC CC1100, 0.00 points. Grading mode CONTESTED. KEEP.
+- [[harvard-divisional-distribution]] — Harvard divisional distribution. One 4-credit departmental course in each of three divisions. KEEP. Two 2025–2026 wordings SUPERSEDED.
+- [[harvard-general-education]] — Harvard General Education. Four courses, one in each of four categories. KEEP.
+- [[literature-humanities]] — Literature Humanities. HUMA CC1001–CC1002, 4 points a term. The readings page names the Odyssey and Song of Solomon, with no translator. An older Adams section names de Selincourt and Warner, and puts Grene on Oedipus. Sappho's title is CONTESTED. KEEP.
+- [[mooc-completion]] — MOOC completion. The Science.org abstract and the postprint agree that completion has not improved over six years. Table S3 is only on the postprint. The 2014 EDUCAUSE article and a Fall 2014 Columbia Magazine sentence use other denominators. KEEP.
+- [[music-humanities]] — Music Humanities. HUMA UN1123, 3.00 points. Thirteen class-page units name people and no piece. An opened score prints K. V. 453 and does not print Figaro. The Centennial syllabus names 36 works. The 2026–2027 bulletin still lists none. KEEP, unit list and repertoire CONTESTED.
+- [[penn-college-general-education]] — Penn College general education. Six foundational requirements and seven sectors. KEEP, sector VII title CONTESTED.
+- [[princeton-general-education-requirement]] — Princeton general education. 2026–27 A.B. and B.S.E. counts. KEEP.
+- [[quantitative-reasoning-with-data]] — Quantitative Reasoning with Data. One Harvard course, letter-graded from the Class of 2029. KEEP.
+- [[university-writing]] — University Writing. ENGL CC1010, 3 points, first year, sections capped at 16, no named books. KEEP, and part of Columbia contested claim C1.
+- [[yale-distributional-requirements]] — Yale distributional requirements. Two and two and two, plus writing, quantitative reasoning, and language. KEEP.
+
+## Entities
+
+- [[a-d-godley]] — A. D. Godley, 1856–1925. Translator of the Loeb Herodotus. Volume I prints First printed 1920. Volume IV prints MCMLXIX. KEEP. Not David Grene.
+- [[alfred-john-church]] — Alfred John Church. M.A., Lincoln College, Oxford, head master at East Retford, on the Macmillan Annals title page, 1884. The 1904 Livy catalog prints 1829–1912. KEEP. The Livy footnote does not name him. Not Michael Grant.
+- [[arthur-galton]] — Arthur Galton, 1852–1921. Editor of Gutenberg eBook 7959. Signed at New College, Oxford, September 15, 1890. KEEP. The chapters in his volume are not numbered.
+- [[arthur-hugh-clough]] — Arthur Hugh Clough, 1819–1861. Editor on Gutenberg eBook 674. KEEP. The file does not name him as translator and does not name Dryden.
+- [[aubrey-stewart]] — Aubrey Stewart, 1844–1918. Named translator of the 1892 Bell Plutarch. KEEP. The contents mark Caesar and Brutus as George Long's.
+- [[augustine]] — Augustine. Named on the 1871 title pages as Aurelius Augustine, Bishop of Hippo. The preface prints A.D. 413 and 426. KEEP. Not the Bettenson Penguin, 2004.
+- [[benjamin-jowett]] — Benjamin Jowett. Named on five opened title pages as B. Jowett, Master of Balliol, Clarendon Press, 1881. A 1998 DLC MARC prints 1817–1893. KEEP. Not Rex Warner. Not 1971.
+- [[brown-university]] — Brown University. Open Curriculum, four degree obligations. KEEP.
+- [[canon-roberts]] — Canon Roberts. Translator of the 1905 Livy on Wikisource. KEEP. Not T. J. Luce. The page does not say he died in 1927.
+- [[clemente-marconi]] — Clemente Marconi. Assistant professor on the 2004 PDF, Professor on the Acropolis 360 page. KEEP. Titles CONTESTED as C10.
+- [[columbia-college]] — Columbia College. B.A. of 124 points, the Core, a major, and a 2.0 GPA. KEEP.
+- [[cornell-university]] — Cornell University. Arts and Sciences catalog page, no year printed on the requirements section. KEEP.
+- [[craig-wright]] — Craig Wright. Instructor of the opened MUSI 112 lecture pages. The removed Coursera listing is a different title, at $49. KEEP.
+- [[dartmouth-college]] — Dartmouth College. Current ORC bachelor's requirements. KEEP.
+- [[david-cartwright]] — David Cartwright. LCCN 96045789 prints 1950- and no death year, on a 1997 companion to Rex Warner's Penguin translation. KEEP. The JSON does not print 1971.
+- [[david-damrosch]] — David Damrosch. Ernest Bernbaum Professor of Literature on HarvardX HUM12x. KEEP.
+- [[david-grene]] — David Grene. Translator of The History. The press biography prints (1913–2002). The British Library record prints x, 699 p. and c1987. KEEP. Page count CONTESTED. Book One was not opened. The 1988 index also spells Greene.
+- [[duffield-osborne]] — Duffield Osborne, 1858–1917. Introduction and notes on the 1904 Livy, and the footnote's retranslator of Books I–III. KEEP. That credit is CONTESTED with the three-name title line. Not T. J. Luce.
+- [[evelyn-shuckburgh]] — Evelyn S. Shuckburgh, 1843–1906. Translator of the 1889 Macmillan Polybius. KEEP. The title pages print "All rights reserved." The Gutenberg cells print "Public domain in the USA."
+- [[george-campbell-macaulay]] — George Campbell Macaulay, 1852–1915. Translator of the 1890 Herodotus. Gutenberg eBooks 2707 and 2456 print his name and say public domain in the USA. KEEP. Not Grene.
+- [[george-long]] — George Long, 1800–1879. Translator of the 1892 Bell Caesar and Brutus. KEEP. Those contents lines name him. The age wording is CONTESTED with Clough.
+- [[gore-vidal]] — Gore Vidal, 1925–2012. Former owner and annotator on a HOLLIS Penguin Thucydides dated [1954]. KEEP. Not the translator.
+- [[gregory-nagy]] — Gregory Nagy. Francis Jones Professor of Classical Greek Literature, and a named translator of the CHS Herodotus selection. KEEP. Not Grene.
+- [[harvard-college]] — Harvard College. A.B. or S.B. of 128 credits. KEEP.
+- [[john-henry-freese]] — John Henry Freese, 1852–1930. Named on the 1904 Livy title lines. Footnote 1 bases Books I–III on his translation. KEEP. That credit is CONTESTED with Osborne. Not T. J. Luce.
+- [[john-j-owen]] — John J. Owen, D.D. Named on the Leavitt & Allen title page, M.DCCC.LVIII, and on the 1848 copyright notice. KEEP. Not Rex Warner.
+- [[john-wilson-ross]] — John Wilson Ross, 1818–1887. Author of Tacitus and Bracciolini, London, 1878, eBook 9098. KEEP. Not Michael Grant.
+- [[livy]] — Livy. Author of the 1905 Roberts translation and of eBook 10828, Books I–III, 1904. KEEP. Catalog "59 BCE-16" is CONTESTED with death in 17 A.D. Directed Studies assigns Luce, Oxford, 1998. That edition was not opened.
+- [[m-i-finley]] — M. I. Finley. Introduction and notes on the revised Warner Thucydides. Died in 1986. KEEP. HOLLIS names him in the 1972 and 1986 statements. The 1954 HOLLIS record does not. A 562-page title names him and the cover does not. Relator CONTESTED.
+- [[marcus-dods]] — Marcus Dods, 1834–1909. Editor of the 1871 City of God. The title pages also say translated by him. KEEP. That byline is CONTESTED with Wilson and Smith. Not Henry Bettenson.
+- [[martin-puchner]] — Martin Puchner. Byron and Anita Wien Professor of Drama and of English and Comparative Literature on HarvardX HUM12x. KEEP.
+- [[michael-thaddeus]] — Michael Thaddeus. Instructor of the Humanities W1123 section site, Last-Modified 25 May 2015. KEEP. Not the Music Humanities chair.
+- [[plutarch]] — Plutarch, 46–120? on the Gutenberg tables. Caesar and Brutus are opened in Clough and in Long. KEEP. "Fifty-sixth year" is CONTESTED with "full fifty-six years old." Not the Fall 2024 pdf.
+- [[poggio-bracciolini]] — Poggio Bracciolini. Named by John Wilson Ross as the writer Ross asserts for the Annals. Ross prints his death on 30 October 1459 and at least 500 gold sequins. KEEP for those sentences. Not a finding that the Annals were forged.
+- [[polybius]] — Polybius. Author of the Histories in Shuckburgh's 1889 translation. KEEP. Directed Studies assigns a PDF and does not name Shuckburgh. That PDF was not opened.
+- [[princeton-university]] — Princeton University. Announcement dated September 14, 2026 for 2026–27. KEEP.
+- [[rachel-adams]] — Rachel Adams. Instructor on the Columbia Literature Humanities section site, telephone (212) 854-3831. KEEP. The pages print no course year.
+- [[rex-warner]] — Rex Warner, 1905–1986. Translator of the Penguin Thucydides. KEEP. The British Library dates ISBN 0140440399 as 1972. A Penguin list prints 656 pp. and no year. The xISBN year 1971 stays contested.
+- [[stephen-murray]] — Stephen Murray. Professor Emeritus. Narration on the Amiens Cathedral tour. KEEP.
+- [[steven-ostrow]] — Steven E. Ostrow. Named on both 21H.301 syllabus PDFs. The 2007 file names him alone. KEEP.
+- [[tacitus]] — Tacitus. Named on the 1884 Macmillan title page, on Gutenberg eBook 7959, and as the subject of Ross, London, 1878. KEEP. Ross is not a translation. The Fall 2024 PDF assigns Michael Grant, Penguin, 1996. That book was not opened.
+- [[thomas-forrest-kelly]] — Thomas Forrest Kelly. Morton B. Knafel Professor of Music. First Nights and two opera courses. KEEP.
+- [[thomas-gordon]] — Thomas Gordon. Gutenberg eBook 7959 names him as translator and prints "-1750". Galton prints that he died in 1750. KEEP. The 1728 title page was not opened. Not Michael Grant.
+- [[penn-college]] — University of Pennsylvania, College of Arts and Sciences. Foundational Approaches and seven sectors. KEEP.
+- [[william-broadhead]] — William Broadhead. Named on the Fall 2004 21H.301 pages. The 2007 PDF does not name him. KEEP.
+- [[william-jackson-brodribb]] — William Jackson Brodribb. M.A., late fellow of St. John's College, Cambridge, on the 1884 title page. The 1904 Livy catalog prints 1829–1905. KEEP. The Livy footnote does not name him. Not Michael Grant.
+- [[yale-college]] — Yale College. 2026–2027 distribution, Directed Studies optional. KEEP.
+
+## Syntheses
+
+- [[self-taught-ivy-core]] — A self-taught Ivy core, from the pages that were opened. Brief questions 6, 7, and 8. Clough and Long each print Caesar and Brutus, public domain in the USA, and neither is the Fall 2024 pdf. Grene's Book One was not opened. No title page prints Rex Warner, Penguin, 1971.
+- [[columbia-shared-core]] — Columbia shared Core, what the opened pages require. Brief question 1. 25 KEEP, 10 CONTESTED, 4 DROP, 4 SUPERSEDED. C10 is 447 against 448. A 2015 section site does not close C8.
+- [[harvard-college-curriculum]] — Harvard College curriculum requirements. Brief question 2. 8 KEEP, 0 CONTESTED, 2 DROP, 2 SUPERSEDED.
+- [[five-college-requirements]] — Princeton, Brown, Penn, Cornell, and Dartmouth, in brief. Brief question 4. 7 KEEP, 1 CONTESTED, 2 DROP.
+- [[free-published-courses]] — What the schools publish for free. Brief question 5. 24 KEEP, 4 CONTESTED, 9 DROP. MUSI 112's lecture pages opened. The course hub returned 403 and is not on the courses table.
+- [[yale-distribution-and-directed-studies]] — Yale distribution and Directed Studies. Brief question 3. 11 KEEP, 2 CONTESTED, 4 DROP, 1 SUPERSEDED. Clough and Long print Caesar and Brutus and are not the Fall 2024 pdf. The age line is CONTESTED. Grene's Book One was not opened.
